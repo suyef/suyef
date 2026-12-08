@@ -4,7 +4,7 @@
 
 - embedded firmware & fpga autonomous @ ucr-fsae
 
-- fixing schedules @ fluxability
+- fixing schedules @ fluxability.io
 
 i also like launching rockets
 
