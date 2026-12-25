@@ -2,9 +2,9 @@
 
 ### currently i work on
 
-- embedded firmware & fpga autonomous @ ucr-fsae
-
 - fixing schedules @ fluxability.io
+
+- embedded firmware & fpga autonomous @ ucr-fsae
 
 i also like launching rockets
 
